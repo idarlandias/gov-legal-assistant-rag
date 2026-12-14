@@ -3,6 +3,9 @@
 <div align="center">
 
 # Assistente Registral CE
+
+![Assistente Registral CE - tela real](assets/capa.png)
+
 ### Assistente de conformidade para o balcão do Registro de Imóveis e do Registro Civil no Ceará
 *Aplica, a cada pedido de certidão, as regras de publicidade e proteção de dados do Código de Normas da CGJ-CE e do Provimento CNJ 149/2023. A decisão é do Oficial Registrador.*
 
